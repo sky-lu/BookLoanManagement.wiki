@@ -11,3 +11,7 @@ Binary messages are used to pass information between the browser and the server 
 If something is changed the server sends back DOM update messages.
 ### Conclusion
 Blazor Server and WebAssembly application both have their advantages and disadvantages. If you want to serve a large number of users and don’t have secret code running, use WASM. It also offers offline support. Use Blazor Server if you need fast loading of the first page or if you have sensitive code that you don’t want to send to the browser.
+
+## 2. EF Core add - migration "build failed".
+If you have two projects in your solution as Project A and Project B. If Project A is not successful build and then Project B data migration will fail. 
+So when you do "update-database", you should make sure that all projects are built successfully!
