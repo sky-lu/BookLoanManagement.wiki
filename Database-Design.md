@@ -1,4 +1,36 @@
 For some tables related to Application authentication and authorization, they are created automatically when I initialize the .Net core project. And I didn't include them here.
 
-![](https://app.creately.com/diagram/6gxNq4z97Os/edit)
+### Books                           
+* Id(PK)
+* ISBN
+* BookTitle
+* CategoryId(FK)
+* Author
+* PublishTime
+* Status
+* DateCreated
+* DateUpdated
+
+### Customers
+* Id(PK)
+* Name
+* Phone
+* Email
+* DateCreated
+* DateUpdated
+
+### Bookings
+* Id(PK)
+* ISBN(FK)
+* CustomerId(FK)
+* DateOut
+* DateIn
+* DateCreated
+* DateUpdated
+
+### Categories
+* Id(PK)
+* CategoryName
+
+
 
