@@ -5,8 +5,8 @@ For some tables related to Application authentication and authorization, they ar
 * ISBN
 * BookTitle
 * CategoryId(FK)
-* Author
-* PublishTime
+* AuthorId(FK)
+* PublisherId(FK)
 * Status
 * DateCreated
 * DateUpdated
@@ -32,5 +32,11 @@ For some tables related to Application authentication and authorization, they ar
 * Id(PK)
 * CategoryName
 
+### Publishers
+Id(PK)
+PublisherName
 
+### Authors
+Id(PK)
+AuthorName
 
