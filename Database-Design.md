@@ -19,7 +19,7 @@ For some tables related to Application authentication and authorization, they ar
 * DateCreated
 * DateUpdated
 
-### Bookings
+### Loans
 * Id(PK)
 * ISBN(FK)
 * CustomerId(FK)
