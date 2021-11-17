@@ -33,10 +33,10 @@ For some tables related to Application authentication and authorization, they ar
 * CategoryName
 
 ### Publishers
-Id(PK)
-PublisherName
+* Id(PK)
+* PublisherName
 
 ### Authors
-Id(PK)
-AuthorName
+* Id(PK)
+* AuthorName
 
