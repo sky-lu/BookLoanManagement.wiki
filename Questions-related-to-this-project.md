@@ -15,3 +15,13 @@ Blazor Server and WebAssembly application both have their advantages and disadva
 ## 2. EF Core add - migration "build failed".
 If you have two projects in your solution as Project A and Project B. If Project A is not successful build and then Project B data migration will fail. 
 So when you do "update-database", you should make sure that all projects are built successfully!
+
+## 3. Data seeding
+[Data Seeding](https://docs.microsoft.com/en-us/ef/core/modeling/data-seeding) is the process of populating a database with an initial set of data.
+
+There are several ways this can be accomplished in EF Core:
+
+* Model seed data
+* Manual migration customization
+* Custom initialization logic
+
