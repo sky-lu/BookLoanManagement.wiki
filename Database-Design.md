@@ -2,7 +2,6 @@ For some tables related to Application authentication and authorization, they ar
 
 ### Books                           
 * Id(PK)
-* ISBN
 * BookTitle
 * CategoryId(FK)
 * AuthorId(FK)
@@ -21,7 +20,7 @@ For some tables related to Application authentication and authorization, they ar
 
 ### Loans
 * Id(PK)
-* ISBN(FK)
+* BookId(FK)
 * CustomerId(FK)
 * DateOut
 * DateIn
