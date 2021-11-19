@@ -27,3 +27,6 @@ There are several ways this can be accomplished in EF Core:
 
 ## 4. GUID in C#
 GUID : Global Unique Identifier. A GUID is a 128-bit integer (16 bytes) that can be used across all computers and networks wherever a unique identifier is required. Such an identifier has a very low probability of being duplicated. `Guid.NewGuid()`to initialize a new instance of the Guid structure.
+
+## 5. Interface vs Abstract class
+An abstract class allows you to create functionality that subclasses can implement or override. An interface only allows you to define functionality, not implement it. And whereas a class can extend only one abstract class, it can take advantage of multiple interfaces.
