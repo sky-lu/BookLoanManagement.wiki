@@ -30,3 +30,6 @@ GUID : Global Unique Identifier. A GUID is a 128-bit integer (16 bytes) that can
 
 ## 5. Interface vs Abstract class
 An abstract class allows you to create functionality that subclasses can implement or override. An interface only allows you to define functionality, not implement it. And whereas a class can extend only one abstract class, it can take advantage of multiple interfaces.
+
+## 6. Unit of work in the repository pattern
+[Unit of work explanation](https://www.c-sharpcorner.com/UploadFile/b1df45/unit-of-work-in-repository-pattern/)
