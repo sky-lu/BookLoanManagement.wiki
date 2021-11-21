@@ -36,3 +36,7 @@ An abstract class allows you to create functionality that subclasses can impleme
 
 ## 7. HttpContext
 A HttpContext object holds information about the current HTTP request. ... Yes each time it is created it creates a server current state of a HTTP request and response. It can hold information like, Request, Response, Server, Session, Item, Cache, User's information like authentication and authorization and much more.
+
+## 8. ??= Operator
+Available in C# 8.0 and later, the null-coalescing assignment operator ??= assigns the value of its right-hand operand to its left-hand operand only if the left-hand operand evaluates to null. The ??= operator doesn't evaluate its right-hand operand if the left-hand operand evaluates to non-null.
+
