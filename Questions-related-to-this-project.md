@@ -33,3 +33,6 @@ An abstract class allows you to create functionality that subclasses can impleme
 
 ## 6. Unit of work in the repository pattern
 [Unit of work explanation](https://www.c-sharpcorner.com/UploadFile/b1df45/unit-of-work-in-repository-pattern/)
+
+## 7. HttpContext
+A HttpContext object holds information about the current HTTP request. ... Yes each time it is created it creates a server current state of a HTTP request and response. It can hold information like, Request, Response, Server, Session, Item, Cache, User's information like authentication and authorization and much more.
