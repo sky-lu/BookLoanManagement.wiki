@@ -40,3 +40,5 @@ A HttpContext object holds information about the current HTTP request. ... Yes e
 ## 8. ??= Operator
 Available in C# 8.0 and later, the null-coalescing assignment operator ??= assigns the value of its right-hand operand to its left-hand operand only if the left-hand operand evaluates to null. The ??= operator doesn't evaluate its right-hand operand if the left-hand operand evaluates to non-null.
 
+## 9. What does NewTonSoft json package do
+This package adds support for formatting and content negotiation to System. Net. Http. It includes support for JSON, XML, and form URL encoded data.
